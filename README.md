@@ -40,17 +40,19 @@ Find the Android APK on the [GitHub releases page](https://github.com/dferrandiz
 
 <p>
   <a href="docs/readme/en/01-calculator.png"><img src="docs/readme/en/01-calculator.png" width="19%" alt="Calculator result"></a>
-  <a href="docs/readme/en/02-magic-square.png"><img src="docs/readme/en/02-magic-square.png" width="19%" alt="Magic square"></a>
-  <a href="docs/readme/en/03-decks.png"><img src="docs/readme/en/03-decks.png" width="19%" alt="Deck practice"></a>
-  <a href="docs/readme/en/04-phone-tricks.png"><img src="docs/readme/en/04-phone-tricks.png" width="19%" alt="Phone tricks"></a>
-  <a href="docs/readme/en/05-card-tricks.png"><img src="docs/readme/en/05-card-tricks.png" width="19%" alt="Card tutorials"></a>
+  <a href="docs/readme/en/02-trick-assistant.png"><img src="docs/readme/en/02-trick-assistant.png" width="19%" alt="Trick gesture introduction"></a>
+  <a href="docs/readme/en/03-phone-tricks.png"><img src="docs/readme/en/03-phone-tricks.png" width="19%" alt="Tricks with the phone"></a>
+  <a href="docs/readme/en/04-card-tricks.png"><img src="docs/readme/en/04-card-tricks.png" width="19%" alt="Tricks with cards"></a>
+  <a href="docs/readme/en/05-colour-pyramid.png"><img src="docs/readme/en/05-colour-pyramid.png" width="19%" alt="The colour at the top"></a>
 </p>
 
 <details>
 <summary>More screenshots</summary>
 
 <p>
-  <a href="docs/readme/en/06-dark.png"><img src="docs/readme/en/06-dark.png" width="19%" alt="Dark calculator"></a>
+  <a href="docs/readme/en/06-card-tutorial.png"><img src="docs/readme/en/06-card-tutorial.png" width="19%" alt="Card tutorial with traditional cards"></a>
+  <a href="docs/readme/en/07-envelope.png"><img src="docs/readme/en/07-envelope.png" width="19%" alt="Prediction envelope"></a>
+  <a href="docs/readme/en/08-dark.png"><img src="docs/readme/en/08-dark.png" width="19%" alt="Dark mode"></a>
 </p>
 
 </details>

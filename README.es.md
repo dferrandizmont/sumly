@@ -39,18 +39,20 @@ Encontrarás el APK de Android en la [página de versiones de GitHub](https://gi
 ## Capturas
 
 <p>
-  <a href="docs/readme/es/01-calculator.png"><img src="docs/readme/es/01-calculator.png" width="19%" alt="Resultado de la calculadora"></a>
-  <a href="docs/readme/es/02-magic-square.png"><img src="docs/readme/es/02-magic-square.png" width="19%" alt="Cuadrado mágico"></a>
-  <a href="docs/readme/es/03-decks.png"><img src="docs/readme/es/03-decks.png" width="19%" alt="Práctica de baraja"></a>
-  <a href="docs/readme/es/04-phone-tricks.png"><img src="docs/readme/es/04-phone-tricks.png" width="19%" alt="Trucos con el móvil"></a>
-  <a href="docs/readme/es/05-card-tricks.png"><img src="docs/readme/es/05-card-tricks.png" width="19%" alt="Tutoriales de cartas"></a>
+  <a href="docs/readme/es/01-calculator.png"><img src="docs/readme/es/01-calculator.png" width="19%" alt="Resultado en la calculadora"></a>
+  <a href="docs/readme/es/02-trick-assistant.png"><img src="docs/readme/es/02-trick-assistant.png" width="19%" alt="Introducción al gesto del truco"></a>
+  <a href="docs/readme/es/03-phone-tricks.png"><img src="docs/readme/es/03-phone-tricks.png" width="19%" alt="Trucos con el móvil"></a>
+  <a href="docs/readme/es/04-card-tricks.png"><img src="docs/readme/es/04-card-tricks.png" width="19%" alt="Trucos con cartas"></a>
+  <a href="docs/readme/es/05-colour-pyramid.png"><img src="docs/readme/es/05-colour-pyramid.png" width="19%" alt="El color de la cima"></a>
 </p>
 
 <details>
 <summary>Más capturas</summary>
 
 <p>
-  <a href="docs/readme/es/06-dark.png"><img src="docs/readme/es/06-dark.png" width="19%" alt="Calculadora en oscuro"></a>
+  <a href="docs/readme/es/06-card-tutorial.png"><img src="docs/readme/es/06-card-tutorial.png" width="19%" alt="Tutorial con cartas tradicionales"></a>
+  <a href="docs/readme/es/07-envelope.png"><img src="docs/readme/es/07-envelope.png" width="19%" alt="El sobre de la predicción"></a>
+  <a href="docs/readme/es/08-dark.png"><img src="docs/readme/es/08-dark.png" width="19%" alt="Modo oscuro"></a>
 </p>
 
 </details>
