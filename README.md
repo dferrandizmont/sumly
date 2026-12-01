@@ -7,6 +7,7 @@
 # Sumly
 
 [![Version](https://img.shields.io/github/v/release/dferrandizmont/sumly?include_prereleases&label=version&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
+[![Downloads](https://img.shields.io/github/downloads/dferrandizmont/sumly/total?label=downloads&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/danielmfdev)
 
 Sumly is an accurate calculator and a collection of magic for amateur magicians. Use it for everyday arithmetic, then explore effects and card tutorials when you are ready to perform.
@@ -15,12 +16,23 @@ Sumly is an accurate calculator and a collection of magic for amateur magicians.
 
 ## Download
 
+<p>
+  <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
+</p>
+
 Google Play is in internal testing and is not publicly available. The App Store version is not published.
 
 <details>
 <summary>Join the beta on Google Play</summary>
 
 Google Play testing is currently internal and access is limited to invited testers. If you have been invited, use the invitation from the developer to join the test. The public store listing is not available yet.
+
+</details>
+
+<details>
+<summary>Install the APK from GitHub</summary>
+
+Find the Android APK on the [GitHub releases page](https://github.com/dferrandizmont/sumly/releases). Follow the instructions on your device to install it. Check the release notes for the version you download.
 
 </details>
 
