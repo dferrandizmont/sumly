@@ -1,0 +1,93 @@
+[English](README.md) · **Español**
+
+<p align="center">
+  <img src="docs/readme/es/header.png" alt="Sumly: Calculadora y magia" width="1024">
+</p>
+
+# Sumly
+
+[![Version](https://img.shields.io/github/v/release/dferrandizmont/sumly?include_prereleases&label=versi%C3%B3n&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
+[![Downloads](https://img.shields.io/github/downloads/dferrandizmont/sumly/total?label=descargas&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_a_un_caf%C3%A9-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/danielmfdev)
+
+Sumly es una calculadora exacta y una colección de magia para aficionados. Úsala para tus cuentas diarias y descubre efectos y tutoriales de cartas cuando quieras actuar.
+
+**Gratis · Sin anuncios · Sin cuenta · Funciona sin conexión**
+
+## Descargas
+
+<p>
+  <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
+</p>
+
+Google Play está en prueba interna y todavía no está disponible públicamente. La versión de App Store no está publicada.
+
+<details>
+<summary>Únete a la beta de Google Play</summary>
+
+La prueba de Google Play es interna y el acceso está limitado a las personas invitadas. Si has recibido una invitación, úsala para unirte a la prueba. La ficha pública aún no está disponible.
+
+</details>
+
+<details>
+<summary>Instala el APK desde GitHub</summary>
+
+Encontrarás el APK de Android en la [página de versiones de GitHub](https://github.com/dferrandizmont/sumly/releases). Sigue las instrucciones de tu dispositivo para instalarlo. Consulta las notas de la versión que descargues.
+
+</details>
+
+## Capturas
+
+<p>
+  <a href="docs/readme/es/01-calculator.png"><img src="docs/readme/es/01-calculator.png" width="19%" alt="Resultado de la calculadora"></a>
+  <a href="docs/readme/es/02-magic-square.png"><img src="docs/readme/es/02-magic-square.png" width="19%" alt="Cuadrado mágico"></a>
+  <a href="docs/readme/es/03-decks.png"><img src="docs/readme/es/03-decks.png" width="19%" alt="Práctica de baraja"></a>
+  <a href="docs/readme/es/04-phone-tricks.png"><img src="docs/readme/es/04-phone-tricks.png" width="19%" alt="Trucos con el móvil"></a>
+  <a href="docs/readme/es/05-card-tricks.png"><img src="docs/readme/es/05-card-tricks.png" width="19%" alt="Tutoriales de cartas"></a>
+</p>
+
+<details>
+<summary>Más capturas</summary>
+
+<p>
+  <a href="docs/readme/es/06-dark.png"><img src="docs/readme/es/06-dark.png" width="19%" alt="Calculadora en oscuro"></a>
+</p>
+
+</details>
+
+Pulsa una captura para ampliarla. Estas imágenes muestran la interfaz en español; la app también está disponible en inglés.
+
+## Funciones
+
+- **Calculadora.** Haz cuentas con aritmética decimal exacta, historial y modo científico.
+- **Modo truco.** Revela una fecha y hora, un número, una carta o una palabra al revés.
+- **Trucos con el móvil.** Descubre las cuatro casillas, el número pensado, 1089 y nueve cifras iguales.
+- **Tutoriales de cartas.** Aprende efectos con una baraja de póker o española.
+- **Barajas ordenadas.** Practica Si Stebbins y Eight Kings, incluida la carta a cualquier número.
+- **Más magia.** Descubre el cuadrado mágico y el calculista relámpago.
+
+<details>
+<summary>Más funciones</summary>
+
+- **Primeros pasos.** El asistente inicial explica el gesto y se puede volver a abrir desde la ayuda. Úsalo para familiarizarte con los controles antes de presentar un efecto.
+- **A tu gusto.** Desactiva el modo truco y elige una piel de calculadora moderna. Sumly es una app independiente, no es la calculadora del sistema ni está afiliada a Google ni a Apple.
+
+</details>
+
+## Privacidad
+
+Sumly funciona sin conexión y no necesita cuenta ni permisos. No tiene anuncios ni compras dentro de la app y no recoge ni transmite datos personales. La política de privacidad explica este enfoque con más detalle y cómo contactar si tienes dudas.
+
+[Política de privacidad](https://sumly.mainshai.com/privacy/) · Soporte: **sumly@mainshai.com**.
+
+## Novedades
+
+La primera versión reúne la calculadora, los efectos, los tutoriales y las herramientas de práctica en español e inglés. Incluye una guía breve para empezar y herramientas para ensayar antes de actuar. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
+
+## Comentarios
+
+Puedes enviar dudas, ideas y errores a [sumly@mainshai.com](mailto:sumly@mainshai.com). Visita la [web](https://sumly.mainshai.com) para conocer Sumly.
+
+## Licencia
+
+La información sobre la licencia aún no se ha publicado.

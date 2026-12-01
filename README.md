@@ -1,0 +1,93 @@
+**English** · [Español](README.es.md)
+
+<p align="center">
+  <img src="docs/readme/en/header.png" alt="Sumly: Calculator and magic" width="1024">
+</p>
+
+# Sumly
+
+[![Version](https://img.shields.io/github/v/release/dferrandizmont/sumly?include_prereleases&label=version&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
+[![Downloads](https://img.shields.io/github/downloads/dferrandizmont/sumly/total?label=downloads&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/danielmfdev)
+
+Sumly is an accurate calculator and a collection of magic for amateur magicians. Use it for everyday arithmetic, then explore effects and card tutorials when you are ready to perform.
+
+**Free · No ads · No account · Works offline**
+
+## Download
+
+<p>
+  <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
+</p>
+
+Google Play is in internal testing and is not publicly available. The App Store version is not published.
+
+<details>
+<summary>Join the beta on Google Play</summary>
+
+Google Play testing is currently internal and access is limited to invited testers. If you have been invited, use the invitation from the developer to join the test. The public store listing is not available yet.
+
+</details>
+
+<details>
+<summary>Install the APK from GitHub</summary>
+
+Find the Android APK on the [GitHub releases page](https://github.com/dferrandizmont/sumly/releases). Follow the instructions on your device to install it. Check the release notes for the version you download.
+
+</details>
+
+## Screenshots
+
+<p>
+  <a href="docs/readme/en/01-calculator.png"><img src="docs/readme/en/01-calculator.png" width="19%" alt="Calculator result"></a>
+  <a href="docs/readme/en/02-magic-square.png"><img src="docs/readme/en/02-magic-square.png" width="19%" alt="Magic square"></a>
+  <a href="docs/readme/en/03-decks.png"><img src="docs/readme/en/03-decks.png" width="19%" alt="Deck practice"></a>
+  <a href="docs/readme/en/04-phone-tricks.png"><img src="docs/readme/en/04-phone-tricks.png" width="19%" alt="Phone tricks"></a>
+  <a href="docs/readme/en/05-card-tricks.png"><img src="docs/readme/en/05-card-tricks.png" width="19%" alt="Card tutorials"></a>
+</p>
+
+<details>
+<summary>More screenshots</summary>
+
+<p>
+  <a href="docs/readme/en/06-dark.png"><img src="docs/readme/en/06-dark.png" width="19%" alt="Dark calculator"></a>
+</p>
+
+</details>
+
+Tap a screenshot to enlarge it. These screenshots currently show the Spanish interface; the app is also available in English.
+
+## Features
+
+- **Calculator.** Work with exact decimal arithmetic, history and scientific mode.
+- **Trick mode.** Reveal a date and time, number, card or upside-down word.
+- **Phone tricks.** Explore four squares, a thought-of number, 1089 and nine matching digits.
+- **Card tutorials.** Learn effects with a poker or Spanish deck.
+- **Stacked decks.** Practise Si Stebbins and Eight Kings, including card at any number.
+- **More magic.** Explore the magic square and lightning calculator.
+
+<details>
+<summary>More features</summary>
+
+- **First steps.** The introductory guide explains the gesture and can be reopened from help. Use the guide to familiarise yourself with the controls before presenting an effect.
+- **Your choice.** Turn trick mode off and choose a modern calculator skin. Sumly is a separate app, not the system calculator, and is not affiliated with Google or Apple.
+
+</details>
+
+## Privacy
+
+Sumly works offline and does not require an account or permissions. It has no ads or in-app purchases and does not collect or transmit user data. The privacy policy explains the app’s approach in more detail and gives you a way to get in touch with questions.
+
+[Privacy policy](https://sumly.mainshai.com/privacy/) · Support: **sumly@mainshai.com**.
+
+## What's new
+
+The first release brings the calculator, magic effects, tutorials and practice tools together in English and Spanish. It includes a short guide for getting started and tools to rehearse before an audience. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+
+## Feedback
+
+Questions, ideas and bug reports are welcome at [sumly@mainshai.com](mailto:sumly@mainshai.com). Visit the [website](https://sumly.mainshai.com) for more about Sumly.
+
+## License
+
+Licensing information has not yet been published.
