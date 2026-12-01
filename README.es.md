@@ -55,7 +55,7 @@ Encontrarás el APK de Android en la [página de versiones de GitHub](https://gi
 
 </details>
 
-Pulsa una captura para ampliarla. Estas imágenes muestran la interfaz en español; la app también está disponible en inglés.
+Pulsa una captura para ampliarla. La app está disponible en español y en inglés.
 
 ## Funciones
 
@@ -82,7 +82,7 @@ Sumly funciona sin conexión y no necesita cuenta ni permisos. No tiene anuncios
 
 ## Novedades
 
-La primera versión reúne la calculadora, los efectos, los tutoriales y las herramientas de práctica en español e inglés. Incluye una guía breve para empezar y herramientas para ensayar antes de actuar. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
+La versión 1.2.0 añade trucos nuevos con sus herramientas y simuladores, como la casilla delatora, el color de la cima, dos montones a ciegas y la reunión de las familias. También trae cartas con diseño tradicional, baraja española de 40 o 48 cartas y teclado físico. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
 
 ## Comentarios
 

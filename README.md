@@ -55,7 +55,7 @@ Find the Android APK on the [GitHub releases page](https://github.com/dferrandiz
 
 </details>
 
-Tap a screenshot to enlarge it. These screenshots currently show the Spanish interface; the app is also available in English.
+Tap a screenshot to enlarge it. The app is available in English and Spanish.
 
 ## Features
 
@@ -82,7 +82,7 @@ Sumly works offline and does not require an account or permissions. It has no ad
 
 ## What's new
 
-The first release brings the calculator, magic effects, tutorials and practice tools together in English and Spanish. It includes a short guide for getting started and tools to rehearse before an audience. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+Version 1.2.0 adds new tricks with their own tools and simulators, such as the telltale tile, the colour at the top, two blind piles and the family reunion. It also brings traditional card designs, a 40 or 48 card Spanish deck and physical keyboard support. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
 
 ## Feedback
 
