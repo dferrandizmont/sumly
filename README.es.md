@@ -84,7 +84,7 @@ Sumly funciona sin conexión y no necesita cuenta ni permisos. No tiene anuncios
 
 ## Novedades
 
-La versión 1.2.0 añade trucos nuevos con sus herramientas y simuladores, como la casilla delatora, el color de la cima, dos montones a ciegas y la reunión de las familias. También trae cartas con diseño tradicional, baraja española de 40 o 48 cartas y teclado físico. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
+La versión 1.2.1 muestra la versión correcta en «Acerca de» y deja a la vista los controles del color de la cima con diez casillas, en horizontal y con letra grande. La primera versión para iPhone está en pruebas. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
 
 ## Comentarios
 

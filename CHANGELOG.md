@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.2.1 — 2026-12-02
+
+- Primera versión para iPhone: aspecto de la calculadora de iOS, menú propio de iOS, separadores de miles según la región y vibración ajustada al iPhone.
+- Android: la pantalla de información muestra la versión correcta (la 1.2.0 mostraba 1.0.0).
+- El color de la cima: con diez casillas la base va en dos filas, y en horizontal o con letra grande los botones quedan a la vista y no se mueven entre pasos.
+- Capturas de tableta en la ficha de Google Play.
+
 ## 1.2.0 — 2026-12-01
 
 - Cuatro trucos nuevos de la tanda 1.2: la casilla delatora y el color de la cima con el móvil, y dos montones a ciegas y la reunión de las familias con cartas, cada uno con su ficha y su simulador.
