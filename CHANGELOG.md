@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.2.2 — 2026-12-03
+
+- Ensayo: dice por qué rechaza una suma y deja cambiar el objetivo con «Cambiar». El teclado queda fijo y la suma siempre a la vista, también con letra grande y en horizontal.
+- «Una palabra» usa solo palabras que dan un número entero de al menos cuatro cifras, con listas nuevas en español e inglés. «Palabra al revés» sale del menú y su vista previa pasa a Ajustes → Objetivo → Una palabra.
+- «Con cartas» muestra los trucos de la baraja elegida, avisa en la ficha si hace falta preparación, se desplaza sin tirones y abre cada truco desde su fila.
+- Textos revisados en toda la app, la ficha de la tienda y la web.
+
 ## 1.2.1 — 2026-12-02
 
 - Primera versión para iPhone: aspecto de la calculadora de iOS, menú propio de iOS, separadores de miles según la región y vibración ajustada al iPhone.

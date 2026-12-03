@@ -17,10 +17,11 @@ Sumly es una calculadora exacta y una colección de magia para aficionados. Úsa
 ## Descargas
 
 <p>
+  <a href="https://apps.apple.com/app/id6841964201"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible en App Store"></a>
   <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
 </p>
 
-Google Play está en prueba interna y todavía no está disponible públicamente. La versión de App Store no está publicada.
+Sumly está en App Store para iPhone. Google Play está en prueba interna y todavía no está disponible públicamente.
 
 <details>
 <summary>Únete a la beta de Google Play</summary>
@@ -84,7 +85,7 @@ Sumly funciona sin conexión y no necesita cuenta ni permisos. No tiene anuncios
 
 ## Novedades
 
-La versión 1.2.1 muestra la versión correcta en «Acerca de» y deja a la vista los controles del color de la cima con diez casillas, en horizontal y con letra grande. La primera versión para iPhone está en pruebas. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
+La versión 1.2.2 mejora el Ensayo: dice por qué rechaza una suma, deja cambiar el objetivo y mantiene fijo el teclado y la suma a la vista. «Una palabra» usa solo palabras que dan un número entero y «Con cartas» muestra los trucos de la baraja elegida. La 1.2.1 fue la primera en App Store para iPhone. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
 
 ## Comentarios
 
