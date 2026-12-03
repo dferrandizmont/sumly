@@ -85,7 +85,7 @@ Sumly funciona sin conexión y no necesita cuenta ni permisos. No tiene anuncios
 
 ## Novedades
 
-La versión 1.2.2 mejora el Ensayo: dice por qué rechaza una suma, deja cambiar el objetivo y mantiene fijo el teclado y la suma a la vista. «Una palabra» usa solo palabras que dan un número entero y «Con cartas» muestra los trucos de la baraja elegida. La 1.2.1 fue la primera en App Store para iPhone. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
+La versión 1.2.3 pule el Ensayo y la lista de trucos: el aviso de los 15 segundos aparece solo, un rechazo se ve entero en horizontal y cada herramienta se llama igual en la lista y en su ficha. La 1.2.2 mejoró el Ensayo: dice por qué rechaza una suma, deja cambiar el objetivo y mantiene fijo el teclado y la suma a la vista. «Una palabra» usa solo palabras que dan un número entero y «Con cartas» muestra los trucos de la baraja elegida. La 1.2.1 fue la primera en App Store para iPhone. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
 
 ## Comentarios
 

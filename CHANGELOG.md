@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 1.2.3 — 2026-12-04
+
+- Ensayo: el aviso de los últimos 15 segundos del minuto aparece y desaparece solo, sin tocar ninguna tecla.
+- Ensayo: el motivo de un rechazo se ve entero sin desplazar, también en horizontal y con letra grande.
+- Trucos: cada herramienta se llama igual en la lista y en su ficha (Actuar, Preparar, Abrir, Simulador o Entrenador).
+- Trucos: las fichas sin preparación ya no muestran una sección «Preparación»; ahora es «Antes de empezar».
+- Con letra grande, el icono de preparación ya no queda solo en otra línea.
+
 ## 1.2.2 — 2026-12-03
 
 - Ensayo: dice por qué rechaza una suma y deja cambiar el objetivo con «Cambiar». El teclado queda fijo y la suma siempre a la vista, también con letra grande y en horizontal.

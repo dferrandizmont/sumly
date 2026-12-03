@@ -85,7 +85,7 @@ Sumly works offline and does not require an account or permissions. It has no ad
 
 ## What's new
 
-Version 1.2.2 improves Rehearsal: it says why it rejects a sum, lets you change the target, and keeps the keypad fixed and the sum in view. “A word” only uses words that give a whole number, and “With cards” shows the tricks for the deck you chose. Version 1.2.1 was the first on the App Store for iPhone. Version 1.2.0 added new tricks with their own tools and simulators, traditional card designs and a 40 or 48 card Spanish deck. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+Version 1.2.3 polishes Rehearsal and the tricks list: the 15-second notice shows on its own, a rejection is fully visible in landscape, and each trick tool has the same name in the list and on its page. Version 1.2.2 improved Rehearsal: it says why it rejects a sum, lets you change the target, and keeps the keypad fixed and the sum in view. “A word” only uses words that give a whole number, and “With cards” shows the tricks for the deck you chose. Version 1.2.1 was the first on the App Store for iPhone. Version 1.2.0 added new tricks with their own tools and simulators, traditional card designs and a 40 or 48 card Spanish deck. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
 
 ## Feedback
 
