@@ -17,10 +17,11 @@ Sumly is an accurate calculator and a collection of magic for amateur magicians.
 ## Download
 
 <p>
+  <a href="https://apps.apple.com/app/id6841964201"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Available on the App Store"></a>
   <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
 </p>
 
-Google Play is in internal testing and is not publicly available. The App Store version is not published.
+Sumly is on the App Store for iPhone. Google Play is in internal testing and is not publicly available.
 
 <details>
 <summary>Join the beta on Google Play</summary>
@@ -84,7 +85,7 @@ Sumly works offline and does not require an account or permissions. It has no ad
 
 ## What's new
 
-Version 1.2.1 shows the right version on the About screen and keeps the colour-at-the-top controls in view with ten tiles, in landscape and with large text. The first iPhone version is in testing. Version 1.2.0 added new tricks with their own tools and simulators, traditional card designs and a 40 or 48 card Spanish deck. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+Version 1.2.1 shows the right version on the About screen and keeps the colour-at-the-top controls in view with ten tiles, in landscape and with large text. It is also the first version on the App Store for iPhone. Version 1.2.0 added new tricks with their own tools and simulators, traditional card designs and a 40 or 48 card Spanish deck. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
 
 ## Feedback
 
