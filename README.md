@@ -19,17 +19,9 @@ Sumly is an accurate calculator and a collection of magic for amateur magicians.
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.sumly.app"><img src="https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&amp;style=for-the-badge" alt="Get it on Google Play"></a>
   <a href="https://apps.apple.com/app/id6841964201"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Available on the App Store"></a>
-  <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
 </p>
 
 Sumly is on Google Play for Android and on the App Store for iPhone.
-
-<details>
-<summary>Install the APK from GitHub</summary>
-
-Find the Android APK on the [GitHub releases page](https://github.com/dferrandizmont/sumly/releases). Follow the instructions on your device to install it. Check the release notes for the version you download.
-
-</details>
 
 ## Screenshots
 
