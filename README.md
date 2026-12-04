@@ -19,9 +19,17 @@ Sumly is an accurate calculator and a collection of magic for amateur magicians.
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.sumly.app"><img src="https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&amp;style=for-the-badge" alt="Get it on Google Play"></a>
   <a href="https://apps.apple.com/app/id6841964201"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Available on the App Store"></a>
+  <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
 </p>
 
 Sumly is on Google Play for Android and on the App Store for iPhone.
+
+<details>
+<summary>Install the APK from GitHub</summary>
+
+Find the Android APK on the [GitHub releases page](https://github.com/dferrandizmont/sumly/releases). Follow the instructions on your device to install it. Check the release notes for the version you download.
+
+</details>
 
 ## Screenshots
 
@@ -71,7 +79,7 @@ Sumly works offline and does not require an account or permissions. It has no ad
 
 ## What's new
 
-Version 1.2.3 polishes Rehearsal and the tricks list: the 15-second notice shows on its own, a rejection is fully visible in landscape, and each trick tool has the same name in the list and on its page. Version 1.2.2 improved Rehearsal: it says why it rejects a sum, lets you change the target, and keeps the keypad fixed and the sum in view. “A word” only uses words that give a whole number, and “With cards” shows the tricks for the deck you chose. Version 1.2.1 was the first on the App Store for iPhone. Version 1.2.0 added new tricks with their own tools and simulators, traditional card designs and a 40 or 48 card Spanish deck. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+Version 1.2.4 fixes small details in Rehearsal: the sum box spans the full width, the decimal key shows a comma in Spanish, and with large text the “Change” link stays visible during a rejection. Version 1.2.3 polishes Rehearsal and the tricks list: the 15-second notice shows on its own, a rejection is fully visible in landscape, and each trick tool has the same name in the list and on its page. Version 1.2.2 improved Rehearsal: it says why it rejects a sum, lets you change the target, and keeps the keypad fixed and the sum in view. “A word” only uses words that give a whole number, and “With cards” shows the tricks for the deck you chose. Version 1.2.1 was the first on the App Store for iPhone. Version 1.2.0 added new tricks with their own tools and simulators, traditional card designs and a 40 or 48 card Spanish deck. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
 
 ## Feedback
 

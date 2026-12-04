@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.2.4 — 2026-12-04
+
+- Ensayo: con la letra grande, el enlace «Cambiar» se ve entero aunque haya un rechazo en pantalla.
+- Ensayo: la caja de la suma ocupa todo el ancho también con pocas cifras, y en español la tecla decimal muestra la coma.
+
 ## 1.2.3 — 2026-12-04
 
 - Ensayo: el aviso de los últimos 15 segundos del minuto aparece y desaparece solo, sin tocar ninguna tecla.

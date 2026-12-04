@@ -19,9 +19,17 @@ Sumly es una calculadora exacta y una colección de magia para aficionados. Úsa
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.sumly.app"><img src="https://img.shields.io/badge/Google_Play-Descargar-414141?logo=googleplay&amp;style=for-the-badge" alt="Disponible en Google Play"></a>
   <a href="https://apps.apple.com/app/id6841964201"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible en App Store"></a>
+  <a href="https://github.com/dferrandizmont/sumly/releases"><img src="https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&amp;style=for-the-badge" alt="GitHub releases"></a>
 </p>
 
 Sumly está en Google Play para Android y en App Store para iPhone.
+
+<details>
+<summary>Instala el APK desde GitHub</summary>
+
+Encontrarás el APK de Android en la [página de versiones de GitHub](https://github.com/dferrandizmont/sumly/releases). Sigue las instrucciones de tu dispositivo para instalarlo. Consulta las notas de la versión que descargues.
+
+</details>
 
 ## Capturas
 
@@ -71,7 +79,7 @@ Sumly funciona sin conexión y no necesita cuenta ni permisos. No tiene anuncios
 
 ## Novedades
 
-La versión 1.2.3 pule el Ensayo y la lista de trucos: el aviso de los 15 segundos aparece solo, un rechazo se ve entero en horizontal y cada herramienta se llama igual en la lista y en su ficha. La 1.2.2 mejoró el Ensayo: dice por qué rechaza una suma, deja cambiar el objetivo y mantiene fijo el teclado y la suma a la vista. «Una palabra» usa solo palabras que dan un número entero y «Con cartas» muestra los trucos de la baraja elegida. La 1.2.1 fue la primera en App Store para iPhone. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
+La versión 1.2.4 arregla detalles del Ensayo: la caja de la suma ocupa todo el ancho, la tecla decimal muestra la coma en español y, con letra grande, el enlace «Cambiar» se ve durante un rechazo. La 1.2.3 pule el Ensayo y la lista de trucos: el aviso de los 15 segundos aparece solo, un rechazo se ve entero en horizontal y cada herramienta se llama igual en la lista y en su ficha. La 1.2.2 mejoró el Ensayo: dice por qué rechaza una suma, deja cambiar el objetivo y mantiene fijo el teclado y la suma a la vista. «Una palabra» usa solo palabras que dan un número entero y «Con cartas» muestra los trucos de la baraja elegida. La 1.2.1 fue la primera en App Store para iPhone. La 1.2.0 añadió trucos nuevos con sus herramientas y simuladores, cartas con diseño tradicional y baraja española de 40 o 48 cartas. Consulta [CHANGELOG.md](CHANGELOG.md) o las [versiones](https://github.com/dferrandizmont/sumly/releases).
 
 ## Comentarios
 
