@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 1.3.0 — 2026-12-04
+
+- Botones menos redondos en toda la app: esquinas de 12 puntos en lugar de la forma de píldora.
+- Cuadrado mágico: la pantalla dice para qué sirve y enlaza su ficha nueva, con lo que ve el público, el paso a paso, por qué funciona, cómo hacerlo en papel y consejos. «Siguiente suma» marca una a una las dieciocho formas de sumar el número y escribe cada suma debajo del cuadrado («39 + 2 + 5 + 11 = 57»). Con el móvil tumbado, el cuadrado ocupa todo el alto y la suma va a su lado. También está en Trucos → Con el móvil.
+- Trucos: un solo criterio en la lista. Tocar una tarjeta abre siempre su ficha; el botón dice siempre «Actuar» y solo aparece cuando el móvil es lo que ve el público. Los trucos que se hacen con cartas o papel indican «Con simulador» o «Con entrenador» y se practican desde la ficha, con «Practicar».
+- Las nueve fechas del calendario y La suma predicha a la vista tienen ficha completa.
+- «Con cartas» ya no va a trompicones al desplazarse.
 
 ## 1.2.4 — 2026-12-04
 
