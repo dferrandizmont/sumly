@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.3.1 — 2026-12-05
+
+- El modo truco avisa de que se apaga solo después de revelar: lo dicen el asistente, la ayuda y el Ensayo, que además deja volver a activarlo con un botón. El ajuste se llama ahora «Apagar el modo truco después de revelar», y en Objetivo el botón dice «Guardar y activar el modo truco» cuando el modo está apagado.
+- Con un objetivo de fecha y hora, Sumly enseña cómo se lee el total («4-12-26 14:53 → 412.261.453») en Objetivo, en el asistente y en el resultado del Ensayo.
+- El asistente termina con «Ensayar ahora» o «Ir a la calculadora».
+- Barajas: Práctica y Número libre enlazan una guía con el truco que se hace con cada una («La carta que falta» y «Carta a cualquier número»), con el método y cómo preparar la baraja de póker.
+- Calculista relámpago: «Cómo se hace» y «Cómo presentarlo» antes de empezar, con un ejemplo resuelto en cada pestaña.
+- Objetivo: ya no deja guardar un número con el que el truco es imposible, «Un número» trae un ejemplo y la lista de «Una palabra» separa las palabras del otro idioma.
+- Ensayo: la tarjeta de rechazo se lee mejor con el tema oscuro y el aviso de los últimos 15 segundos desaparece cuando ya no hace falta.
+- La ayuda de la calculadora ya no habla del otro sistema ni de un resultado provisional en gris.
+- Con la app en inglés, la web y la política de privacidad se abren en inglés. Acerca de muestra el correo de soporte una sola vez, con un botón para copiarlo.
+- Lector de pantalla: las teclas científicas y el tirador del historial tienen nombre propio.
+- En tableta, las fichas tienen todas el mismo ancho y las veintiuna cartas quedan centradas.
+- La suma predicha a la vista tiene un consejo nuevo para cuando alguien escribe un número con nueves.
+- Política de privacidad actualizada: explica la copia de seguridad de Android.
+
 ## 1.3.0 — 2026-12-04
 
 - Botones menos redondos en toda la app: esquinas de 12 puntos en lugar de la forma de píldora.
