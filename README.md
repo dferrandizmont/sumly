@@ -38,7 +38,7 @@ Find the Android APK on the [GitHub releases page](https://github.com/dferrandiz
   <a href="docs/readme/en/02-trick-assistant.png"><img src="docs/readme/en/02-trick-assistant.png" width="19%" alt="Trick gesture introduction"></a>
   <a href="docs/readme/en/03-phone-tricks.png"><img src="docs/readme/en/03-phone-tricks.png" width="19%" alt="Tricks with the phone"></a>
   <a href="docs/readme/en/04-card-tricks.png"><img src="docs/readme/en/04-card-tricks.png" width="19%" alt="Tricks with cards"></a>
-  <a href="docs/readme/en/05-colour-pyramid.png"><img src="docs/readme/en/05-colour-pyramid.png" width="19%" alt="The colour at the top"></a>
+  <a href="docs/readme/en/05-colour-pyramid.png"><img src="docs/readme/en/05-colour-pyramid.png" width="19%" alt="The color at the top"></a>
 </p>
 
 <details>
@@ -75,15 +75,15 @@ Tap a screenshot to enlarge it. The app is available in English and Spanish.
 
 Sumly works offline and does not require an account or permissions. It has no ads or in-app purchases and does not collect or transmit user data. The privacy policy explains the app’s approach in more detail and gives you a way to get in touch with questions.
 
-[Privacy policy](https://sumly.mainshai.com/privacy/) · Support: **sumly@mainshai.com**.
+[Privacy policy](https://sumly.mainshai.com/en/privacy/) · Support: **sumly@mainshai.com**.
 
 ## What's new
 
-Version 1.3.1 explains that trick mode turns itself off after the reveal, in the assistant, the help and Rehearsal, where a button turns it back on. With a date-and-time target, Sumly shows how the total reads. The assistant ends with “Rehearse now” or “Go to the calculator”, and Cards link a guide to the trick for each deck. Quick calculator now has “How it’s done” and “How to present it”. Rehearsal rejection cards read better in dark theme, and the English app opens the website and privacy policy in English. Version 1.3.0 adds the magic square to Tricks → With the phone, with its own page and guide; “Next sum” highlights each group and writes the sum under the square. The tricks list is clearer: “Perform” only appears on the tricks the audience sees, and the others say “With simulator” or “With trainer”. Buttons are less rounded and “With cards” scrolls smoothly. Version 1.2.4 fixes small details in Rehearsal: the sum box spans the full width, the decimal key shows a comma in Spanish, and with large text the “Change” link stays visible during a rejection. Version 1.2.3 polishes Rehearsal and the tricks list: the 15-second notice shows on its own, a rejection is fully visible in landscape, and each trick tool has the same name in the list and on its page. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+Version 1.3.2 adds a month-first date format (the default for new installs in the US), keeps the value when you paste a grouped number as the target, warns about the minutes around midnight with the Time target, keeps exact values when you recall a history result and gives exact arccosine and arcsine near 1. Notices that aren’t errors use a neutral tone, the Any number practice mode is called “Quiz,” and the app speaks American English. Version 1.3.1 explains that trick mode turns itself off after the reveal, in the assistant, the help and Rehearsal, where a button turns it back on. With a date-and-time target, Sumly shows how the total reads. The assistant ends with “Rehearse now” or “Go to the calculator,” and Cards link a guide to the trick for each deck. Quick calculator now has “How it’s done” and “How to present it.” Rehearsal rejection cards read better in dark theme, and the English app opens the website and privacy policy in English. Version 1.3.0 adds the magic square to Tricks → With the phone, with its own page and guide; “Next sum” highlights each group and writes the sum under the square. The tricks list is clearer: “Perform” only appears on the tricks the audience sees, and the others say “With simulator” or “With trainer.” Buttons are less rounded and “With cards” scrolls smoothly. Version 1.2.4 fixes small details in Rehearsal: the sum box spans the full width, the decimal key shows a comma in Spanish, and with large text the “Change” link stays visible during a rejection. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
 
 ## Feedback
 
-Questions, ideas and bug reports are welcome at [sumly@mainshai.com](mailto:sumly@mainshai.com). Visit the [website](https://sumly.mainshai.com) for more about Sumly.
+Questions, ideas and bug reports are welcome at [sumly@mainshai.com](mailto:sumly@mainshai.com). Visit the [website](https://sumly.mainshai.com/en/) for more about Sumly.
 
 ## License
 

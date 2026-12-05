@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.2 — 2026-12-05
+
+- La app en inglés usa ahora inglés de Estados Unidos («color», «center», «practice», «math»…), con comillas y puntuación americanas; lo mismo en las fichas de tienda en inglés y en la web.
+- Web en inglés: la demostración de la portada lee el total con el mes primero (mes · día · año), como el formato de partida de la app en Estados Unidos, lo rotula así y, desde el segundo 45, usa ya el minuto siguiente, como la app. La web en español sigue con día · mes · año.
+- Los enlaces ingleses de la ficha de iOS y del README llevan a la web y a la política de privacidad en inglés.
+- En el iPhone, revelar antes de terminar de teclear el número enseña solo el total, sin una operación con cifras que nadie escribió.
+- Objetivo: al pegar un número agrupado («2.026» en español, «2,026» en inglés) se entiende el número entero, no un decimal; los decimales se siguen escribiendo con la coma (o el punto en inglés).
+- Formato nuevo para el objetivo de fecha: «Mes, día, año y hora · 24 h» (12-17-26 09:41 → 1.217.260.941). Es el de partida en instalaciones nuevas con la región del móvil en Estados Unidos; quien ya usaba Sumly conserva su objetivo. La ayuda explica que el total se lee en el orden del formato elegido.
+- Con el objetivo «Hora», entre las 23:59:45 y las 00:01:44 Objetivo y Ensayo avisan de que el total sería demasiado pequeño y de cuándo vuelve a funcionar; si el Ensayo lo rechaza, dice hasta cuándo esperar.
+- Científica: el arcocoseno y el arcoseno muy cerca de 1 y −1 dan el resultado exacto en vez de 0.
+- Historial: recuperar un resultado sigue la cuenta con el valor exacto (1 ÷ 3, recuperar, × 3 da 1).
+- El aviso de los 15 segundos del Ensayo y el de la vista previa en notación científica dejan el rojo de error y pasan a un tono neutro: informan, no son fallos.
+- Si el móvil no puede vibrar, el asistente y Ajustes lo dicen en tono neutro y explican que en el Ensayo se ve si el efecto queda armado o se rechaza.
+- Barajas → Número libre: el modo de práctica del selector se llama «Examen» («Quiz» en inglés), para no repetir la pestaña «Práctica».
+- Fichas: la primera captura de Google Play muestra el total que da la fecha y la hora, con un reloj al lado; la de la pirámide en inglés ya dice «color». La ficha de App Store aclara al final que Sumly no es la calculadora del sistema ni está afiliada a Apple.
+- Interno: pruebas nuevas de la lectura del total como fecha y hora, del objetivo inalcanzable, del apagado del modo truco tras revelar y de las guías de Barajas y del Calculista; código sin uso eliminado y dependencias actualizadas (versiones de parche y menores).
+
 ## 1.3.1 — 2026-12-05
 
 - El modo truco avisa de que se apaga solo después de revelar: lo dicen el asistente, la ayuda y el Ensayo, que además deja volver a activarlo con un botón. El ajuste se llama ahora «Apagar el modo truco después de revelar», y en Objetivo el botón dice «Guardar y activar el modo truco» cuando el modo está apagado.
