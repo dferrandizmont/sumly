@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.3 — 2026-12-08
+
+- Sumly puede pedirte una valoración en la tienda, como mucho tres veces y nunca mientras actúas: solo en Ajustes o después de un ensayo que sale bien, cuando ya llevas una semana usándola y has hecho el truco unas cuantas veces. Acerca de tiene además «Valorar Sumly», que abre la ficha de la tienda.
+
 ## 1.3.2 — 2026-12-05
 
 - La app en inglés usa ahora inglés de Estados Unidos («color», «center», «practice», «math»…), con comillas y puntuación americanas; lo mismo en las fichas de tienda en inglés y en la web.
