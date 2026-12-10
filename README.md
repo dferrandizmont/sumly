@@ -8,7 +8,7 @@
 
 [![Version](https://img.shields.io/github/v/release/dferrandizmont/sumly?include_prereleases&label=version&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
 [![Downloads](https://img.shields.io/github/downloads/dferrandizmont/sumly/total?label=downloads&color=24396D)](https://github.com/dferrandizmont/sumly/releases)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/danielmfdev)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/danielmf.dev)
 
 Sumly is an accurate calculator and a collection of magic for amateur magicians. Use it for everyday arithmetic, then explore effects and card tutorials when you are ready to perform.
 
