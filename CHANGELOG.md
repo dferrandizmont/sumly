@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.4.0 — 2026-12-15
+
+- Trucos tiene una pestaña nueva, «Repertorio», con los trucos que marcas desde su ficha (el marcador está arriba). Se ordenan arrastrando, se quitan deslizando, con «Deshacer», y se guardan en el móvil.
+- Mis objetivos: en Ajustes → Objetivo puedes guardar hasta cinco objetivos con nombre (fecha y hora, un número, una carta, una palabra…) y cambiar de uno a otro. Tocar uno lo carga y se guarda con «Guardar»; nada se activa solo. Las fechas se siguen calculando al momento.
+- Ensayo más realista: «Sumas del público» te da números al azar para teclear, y algunos se pasan del objetivo; «Situaciones difíciles» practica el borde de los 15 segundos, una entrada no válida y cómo recuperarte de una suma que se pasa.
+- Ensayo: las mejores marcas (tiempo y racha) se guardan y se pueden borrar. Hay un reloj de práctica que solo existe dentro del Ensayo; la calculadora real y su historial no se tocan.
+- Ensayo: el aviso de rechazo se borra al seguir tecleando y la lista de pasos ya no corta un paso por la mitad.
+- Si terminas el asistente con «Ensayar ahora», el primer ensayo es guiado: empieza con una suma ya puesta y el paso «Mantén +».
+- El último paso del asistente es más claro: sin «Saltar», con el formato en una sola fila que abre la lista y los dos botones del mismo ancho.
+- Actuar ya no deja el ensayo a un toque del público: el calendario, el mosaico y la pirámide de colores se abren solo con la pantalla del público, y «Ensayar» está en la ficha del truco. Al revelar hay títulos nuevos: «La casilla cambiada» y «La cima».
+- En el iPhone, los botones naranjas llevan texto negro, más legible, y las pestañas ocupan todo el ancho.
+- La baraja española dice «40 o 48 cartas».
+- Bajo «Ensayar» y «Practicar» una línea explica cómo se practica: «Paso a paso», «Con el simulador» o «Con el entrenador».
+- La solapa del sobre ya no asoma por las esquinas, y La reunión de las familias termina con un botón claro.
+- La guía en inglés usa inglés de Estados Unidos, y «El número pensado» tiene una miniatura nueva.
+- Interno: pruebas nuevas de Mi repertorio, Mis objetivos y el Ensayo.
+
 ## 1.3.3 — 2026-12-08
 
 - Sumly puede pedirte una valoración en la tienda, como mucho tres veces y nunca mientras actúas: solo en Ajustes o después de un ensayo que sale bien, cuando ya llevas una semana usándola y has hecho el truco unas cuantas veces. Acerca de tiene además «Valorar Sumly», que abre la ficha de la tienda.

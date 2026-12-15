@@ -35,17 +35,16 @@ Find the Android APK on the [GitHub releases page](https://github.com/dferrandiz
 
 <p>
   <a href="docs/readme/en/01-calculator.png"><img src="docs/readme/en/01-calculator.png" width="19%" alt="Calculator result"></a>
-  <a href="docs/readme/en/02-trick-assistant.png"><img src="docs/readme/en/02-trick-assistant.png" width="19%" alt="Trick gesture introduction"></a>
   <a href="docs/readme/en/03-phone-tricks.png"><img src="docs/readme/en/03-phone-tricks.png" width="19%" alt="Tricks with the phone"></a>
   <a href="docs/readme/en/04-card-tricks.png"><img src="docs/readme/en/04-card-tricks.png" width="19%" alt="Tricks with cards"></a>
   <a href="docs/readme/en/05-colour-pyramid.png"><img src="docs/readme/en/05-colour-pyramid.png" width="19%" alt="The color at the top"></a>
+  <a href="docs/readme/en/06-card-tutorial.png"><img src="docs/readme/en/06-card-tutorial.png" width="19%" alt="Card tutorial with traditional cards"></a>
 </p>
 
 <details>
 <summary>More screenshots</summary>
 
 <p>
-  <a href="docs/readme/en/06-card-tutorial.png"><img src="docs/readme/en/06-card-tutorial.png" width="19%" alt="Card tutorial with traditional cards"></a>
   <a href="docs/readme/en/07-envelope.png"><img src="docs/readme/en/07-envelope.png" width="19%" alt="Prediction envelope"></a>
   <a href="docs/readme/en/08-dark.png"><img src="docs/readme/en/08-dark.png" width="19%" alt="Dark mode"></a>
 </p>
@@ -79,7 +78,7 @@ Sumly works offline and does not require an account or permissions. It has no ad
 
 ## What's new
 
-Version 1.3.3 may ask you to rate Sumly in the store, three times at most and never while you perform (only in Settings or after a successful rehearsal), and About has a new “Rate Sumly” link to the store page. Version 1.3.2 adds a month-first date format (the default for new installs in the US), keeps the value when you paste a grouped number as the target, warns about the minutes around midnight with the Time target, keeps exact values when you recall a history result and gives exact arccosine and arcsine near 1. Notices that aren’t errors use a neutral tone, the Any number practice mode is called “Quiz,” and the app speaks American English. Version 1.3.1 explains that trick mode turns itself off after the reveal, in the assistant, the help and Rehearsal, where a button turns it back on. With a date-and-time target, Sumly shows how the total reads. The assistant ends with “Rehearse now” or “Go to the calculator,” and Cards link a guide to the trick for each deck. Quick calculator now has “How it’s done” and “How to present it.” Rehearsal rejection cards read better in dark theme, and the English app opens the website and privacy policy in English. Version 1.3.0 adds the magic square to Tricks → With the phone, with its own page and guide; “Next sum” highlights each group and writes the sum under the square. The tricks list is clearer: “Perform” only appears on the tricks the audience sees, and the others say “With simulator” or “With trainer.” Buttons are less rounded and “With cards” scrolls smoothly. Version 1.2.4 fixes small details in Rehearsal: the sum box spans the full width, the decimal key shows a comma in Spanish, and with large text the “Change” link stays visible during a rejection. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
+Version 1.4.0 adds a Repertoire tab in Tricks for the ones you bookmark, up to five named targets in Settings → Target, and a more realistic Rehearsal with random audience sums, tricky situations, saved best marks and a practice clock. Version 1.3.3 may ask you to rate Sumly in the store, three times at most and never while you perform (only in Settings or after a successful rehearsal), and About has a new “Rate Sumly” link to the store page. Version 1.3.2 adds a month-first date format (the default for new installs in the US), keeps the value when you paste a grouped number as the target, warns about the minutes around midnight with the Time target, keeps exact values when you recall a history result and gives exact arccosine and arcsine near 1. Notices that aren’t errors use a neutral tone, the Any number practice mode is called “Quiz,” and the app speaks American English. Version 1.3.1 explains that trick mode turns itself off after the reveal, in the assistant, the help and Rehearsal, where a button turns it back on. With a date-and-time target, Sumly shows how the total reads. The assistant ends with “Rehearse now” or “Go to the calculator,” and Cards link a guide to the trick for each deck. Quick calculator now has “How it’s done” and “How to present it.” Rehearsal rejection cards read better in dark theme, and the English app opens the website and privacy policy in English. Version 1.3.0 adds the magic square to Tricks → With the phone, with its own page and guide; “Next sum” highlights each group and writes the sum under the square. The tricks list is clearer: “Perform” only appears on the tricks the audience sees, and the others say “With simulator” or “With trainer.” Buttons are less rounded and “With cards” scrolls smoothly. Version 1.2.4 fixes small details in Rehearsal: the sum box spans the full width, the decimal key shows a comma in Spanish, and with large text the “Change” link stays visible during a rejection. See [CHANGELOG.md](CHANGELOG.md) or the [releases](https://github.com/dferrandizmont/sumly/releases).
 
 ## Feedback
 
