@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.1 — 2026-12-29
+
+- Los números usan los separadores de miles y decimales de la región y el formato numérico de tu móvil, aunque elijas otro idioma para Sumly.
+- En la India, la calculadora con aspecto de iPhone agrupa los números a la manera india (1,00,000).
+- Al copiar un resultado se copia tal como se ve.
+- Objetivo avisa si escribes un decimal con el separador que no toca, como 0.910 donde se usa la coma. Antes lo guardaba como 910.
+- En el iPhone, los números y las sumas largas se ven enteros mientras los escribes: la letra encoge antes de cortar el principio, también si usas letra grande. Los avisos como «No se puede dividir entre 0» tampoco se cortan.
+- En el iPhone, un total de fecha y hora o cualquier número de hasta 15 cifras sale completo, sin redondear ni pasar a notación científica, también en pantallas estrechas.
+
 ## 1.4.0 — 2026-12-15
 
 - Trucos tiene una pestaña nueva, «Repertorio», con los trucos que marcas desde su ficha (el marcador está arriba). Se ordenan arrastrando, se quitan deslizando, con «Deshacer», y se guardan en el móvil.
