@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.0 — 2026-12-31
+
+- Nueve trucos nuevos, con ficha paso a paso y ensayo. Con el móvil: «El cambiazo», «El viaje imposible», «El último vagón», «La memoria prodigiosa» y «El teclado embrujado». Con cartas: «Ocho parejas al unísono», «La tercera carta por teléfono», «¿Cuántas cartas has movido?» y «Los ases al tacto».
+- Improvisar: en Trucos, di qué tienes a mano y Sumly te propone qué hacer, con tu repertorio primero.
+- Barajas nuevas: la española y la de póker están redibujadas a partir de dos barajas clásicas, y todas las ilustraciones de los trucos comparten el mismo estilo.
+- Trucos corregidos: «Nueve cifras iguales» empieza siempre con la calculadora limpia, y las instrucciones de «La próxima carta que gire» y «Los cuatro ladrones» evitan los casos en que el final no salía.
+- La calculadora científica ya no redondea a cero antes de tiempo, y el visor y el historial muestran siempre el mismo resultado.
+- Una entrada dañada del historial ya no cambia el modo truco, y lo que se ve al volver a abrir la app coincide con lo último que hiciste.
+- Con aspecto de iPhone: el historial agrupa bien por días en los cambios de hora de marzo y octubre, copiar da las cifras que ves, puedes salir del sobre cerrado con una pulsación larga y deslizar para borrar funciona en todo el visor.
+- En el móvil, Sumly se queda siempre en vertical, aunque lo tumbes. La bienvenida y la ayuda explican cómo abrir la calculadora científica sin girarlo.
+
 ## 1.4.1 — 2026-12-29
 
 - Los números usan los separadores de miles y decimales de la región y el formato numérico de tu móvil, aunque elijas otro idioma para Sumly.
