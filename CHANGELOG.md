@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.1 — 2027-01-01
+
+- Dibujos nuevos en dos trucos: «El viaje imposible» cambia sus nueve dibujos por motivos de mago grabados en linóleo (ojo, daga, mano, luna, reloj, rosa, vela, llave y copa) y «El último vagón» estrena una locomotora de vapor y siete vagones de época dibujados a pluma.
+- Con aspecto de iPhone, los botones desactivados se leen bien.
+
 ## 1.5.0 — 2026-12-31
 
 - Nueve trucos nuevos, con ficha paso a paso y ensayo. Con el móvil: «El cambiazo», «El viaje imposible», «El último vagón», «La memoria prodigiosa» y «El teclado embrujado». Con cartas: «Ocho parejas al unísono», «La tercera carta por teléfono», «¿Cuántas cartas has movido?» y «Los ases al tacto».
