@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.2 — 2027-01-02
+
+- Calculadora: al borrar una cifra de un número largo recuperado de la memoria quedan las demás cifras que se ven; antes podía quedar un 10.
+- Calculadora científica: seno, coseno y tangente ya no dan 0 a una distancia ínfima de 90°, 180°, 270° o 360°.
+- Con aspecto de iPhone, los lectores de pantalla avisan de que un botón está desactivado.
+- Si la app tarda en abrirse, los separadores de miles y decimales siguen siendo los de la región del móvil.
+- «El último vagón»: si sales a mitad de la repetición, al volver sigue donde estaba, aunque el sobre ya esté abierto.
+- Explicaciones más precisas en tres trucos: las frases de «El teclado embrujado» valen para cualquier recorrido, «¿Cuántas cartas has movido?» ya no promete otra carta y el dibujo de «Los ases al tacto» saca el as boca abajo.
+
 ## 1.5.1 — 2027-01-01
 
 - Dibujos nuevos en dos trucos: «El viaje imposible» cambia sus nueve dibujos por motivos de mago grabados en linóleo (ojo, daga, mano, luna, reloj, rosa, vela, llave y copa) y «El último vagón» estrena una locomotora de vapor y siete vagones de época dibujados a pluma.
